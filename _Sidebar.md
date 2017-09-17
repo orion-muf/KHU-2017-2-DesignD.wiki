@@ -1,1 +1,1 @@
-#### 시나리오
+#### [시나리오](https://github.com/muf/KHU-2017-2-DesignD/wiki/%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
