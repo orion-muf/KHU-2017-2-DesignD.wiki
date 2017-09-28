@@ -2,6 +2,9 @@
 #### Class User
 ## Descripttion
 - 시스템에서의 모든 사용자 클래스
+### 변수
+- id @아이디
+- passwd @패스워드
 
 #### Class Player
 - 시스템에서의 모든 사용자 클래스
