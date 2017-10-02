@@ -31,5 +31,5 @@ Domain class Diagram + Activity Diagram => Sequence Diagram (+ State Diagram)
 
 - `State Event`는 "시스템 내에서" 어떤 일이 발생 했을 때(상태가 발생) 특정 프로세스를 트리거 시키는 이벤트를 말한다. 그래서 이를 `Internal Event`라고도 부른다. 예를 들어, 물건이 0개가 되었을 경우, 판매자에게 재고 구매가 필요함을 알려주는 "Reorder point reached" 이벤트가 있을 수 있다.
 
-- bussiness event 식별 방법으로는, 특정 이벤트를 생각하고 이를 위한 과정을 나열 해보는 방법과, 특정 시나리오를 생각하고(특정 사용자가 특정 행위를 하려고 할 때, 발생할 수 있는 모든 상황을 고려해서 나열해본다.) 순서를 나열 (Sequence of actions) 해보고 이 중에서 시스템에 영향을 주는 (affecting events) 이벤트를 추출하는 방법이 있다.
+- bussiness event 식별 방법으로는, 특정 액션을 생각하고 이를 위한 과정을 나열 해보는 방법과, 특정 사용자와 시스템을 생각하고 발생할 수 있는 모든 상황을 고려해서 순서를 나열 해보고 이 중에서 시스템에 영향을 주는 (affecting events) 이벤트를 추출하는 방법이 있다.
 
