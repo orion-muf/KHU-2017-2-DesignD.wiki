@@ -9,8 +9,8 @@
 ### 요약 정리
 #### 1단계
 SVD 작성(시나리오 기재) 
--> Use Case ( `Actor`, `Event`, `Name`, `Brief Description` ) (시스템의 쓰임새) -> `Use Case Diagram `
--> `Things` 식별 -> 객체와 그 속성 -> 객체 끼리의 관계 -> `Domain Class Diagram`
+- Use Case ( `Actor`, `Event`, `Name`, `Brief Description` ) (시스템의 쓰임새) -> `Use Case Diagram `
+- `Things` 식별 -> 객체와 그 속성 -> 객체 끼리의 관계 -> `Domain Class Diagram`
 
 #### 2단계 ( Develop )
 Use Case => Fully developed use case description ( Flow of activities가 포함 ) -> Activity Diagram
