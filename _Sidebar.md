@@ -7,3 +7,6 @@
 - [Use Case](https://github.com/muf/KHU-2017-2-DesignD/wiki/Use-Case)
 ### 분석 단계
 - [Domain Class](https://github.com/muf/KHU-2017-2-DesignD/wiki/%EC%84%A4%EA%B3%84-%EB%8B%A8%EA%B3%84-%EB%AC%B8%EC%84%9C-(-Class-))
+
+### 설계 단계
+- [기능 정의](https://github.com/muf/KHU-2017-2-DesignD/wiki/%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EB%8A%A5-%EB%8B%A8%EC%9C%84-%EC%A0%95%EC%9D%98) 
